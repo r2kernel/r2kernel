@@ -1,11 +1,11 @@
 {
-  "build_id": "1.0.1-20261121T170248Z-cbd9ef10",
+  "build_id": "1.0.2-20261216T112539Z-44008cad",
   "distribution_url": "https://download.r2kernel.org",
   "docs_site_url": "https://docs.r2kernel.org/",
-  "download_base_url": "https://download.r2kernel.org/r2kernel/releases/1.0.1",
+  "download_base_url": "https://download.r2kernel.org/r2kernel/releases/1.0.2",
   "product": "r2kernel",
-  "release_tag": "v1.0.1",
-  "release_version": "1.0.1",
+  "release_tag": "v1.0.2",
+  "release_version": "1.0.2",
   "repositories": {
     "docs": "https://github.com/r2kernel/docs.git",
     "entry": "https://github.com/r2kernel/r2kernel.git",
