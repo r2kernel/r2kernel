@@ -5,9 +5,9 @@
 set -eu
 
 main() {
-VERSION=1.0.2
-TAG=v1.0.2
-EXPECTED_MANIFEST_SHA256=e2b965e105099f656c136858282de7a92cf02297608bd9ff8281886c53c37c63
+VERSION=1.1.0
+TAG=v1.1.0
+EXPECTED_MANIFEST_SHA256=fb04d8f4cc08876e364737397bfb76b720109b8e52af495485a9cba8cc5bc9fe
 DEFAULT_REPO_SLUG=r2kernel/r2kernel
 REPO_SLUG="${R2KERNEL_RELEASE_REPO_SLUG:-$DEFAULT_REPO_SLUG}"
 if [ -n "${R2KERNEL_INSTALL_ID:-}" ]; then
@@ -44,8 +44,8 @@ esac
 # This is integrity verification against this script, not a signature: anyone
 # who can change this script can change the hashes, so obtain it over HTTPS.
 case "$os_name-$arch_name" in
-  linux-aarch64) EXPECTED_INSTALLER_SHA256="23d9c49e144745e610c5e2c2217c643e7e5e522cf53b6dd26676befeda5eabd7" ;;
-  linux-x86_64) EXPECTED_INSTALLER_SHA256="f9741d256268558096d90d4c50f962324f957267cd95173ce00748ba98d42f22" ;;
+  linux-aarch64) EXPECTED_INSTALLER_SHA256="aae50ab8859b6b2a417d9c7c1d12fb47fec25b17498d1fafb26c822c6826edcb" ;;
+  linux-x86_64) EXPECTED_INSTALLER_SHA256="3939dffe61aac5138ba56a661095cce15b6ad71c92bd263cf0f994fd96fd0fc0" ;;
   *) echo "No trusted installer SHA256 for $os_name-$arch_name in release $VERSION." >&2; exit 1 ;;
 esac
 if command -v sha256sum >/dev/null 2>&1; then
@@ -151,7 +151,7 @@ else
   exit 1
 fi
 
-DEFAULT_BASE_URL=https://download.r2kernel.org/r2kernel/releases/1.0.2
+DEFAULT_BASE_URL=https://download.r2kernel.org/r2kernel/releases/1.1.0
 DEFAULT_DISTRIBUTION_URL=https://download.r2kernel.org
 BASE_URL="${R2KERNEL_RELEASE_BASE_URL:-$DEFAULT_BASE_URL}"
 # A given distribution URL wins. A given release base URL alone names a static

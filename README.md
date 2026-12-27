@@ -4,15 +4,15 @@ R2Kernel™ provides a common runtime for launching, connecting, and monitoring
 robot software, on a single host or across multiple hosts within one robot. It
 is a project of Librerobotics™.
 
-This repository is the release entry for `v1.0.2` (version
-`1.0.2`). It holds the installer bootstrap and the release
+This repository is the release entry for `v1.1.0` (version
+`1.1.0`). It holds the installer bootstrap and the release
 metadata. The SDK and the documentation have their own repositories.
 
 ## Install
 
 These steps are for Ubuntu and Debian with systemd. Linux packages are available
-for `x86_64` and `aarch64`. The `aarch64` packages have not been qualified on ARM
-hardware, and R2Kernel has not been qualified for hard real-time use; see
+for `x86_64` and `aarch64`. The `aarch64` packages are not qualified for ARM
+hardware in general, and R2Kernel is not qualified for hard real-time use; see
 [Support and Compatibility](https://docs.r2kernel.org/reference/support-and-compatibility/).
 
 1. Prepare the host:
@@ -35,11 +35,11 @@ hardware, and R2Kernel has not been qualified for hard real-time use; see
    To install exactly this release instead of the current stable one:
 
    ```bash
-   curl --proto '=https' --tlsv1.2 -fsSL https://download.r2kernel.org/install.sh | sh -s -- --version 1.0.2
+   curl --proto '=https' --tlsv1.2 -fsSL https://download.r2kernel.org/install.sh | sh -s -- --version 1.1.0
    ```
 
    The `install.sh` attached to this release in
-   [Releases](https://github.com/r2kernel/r2kernel/releases) is also fixed to `1.0.2`.
+   [Releases](https://github.com/r2kernel/r2kernel/releases) is also fixed to `1.1.0`.
 
 3. Check the installation in the default location:
 
@@ -82,7 +82,7 @@ and the notices included with your installation.
 
 - This repository: `install.sh`, `release.json` (release metadata), and
   `r2kernel.repos` (the matching SDK and documentation revisions).
-- [SDK](https://github.com/r2kernel/sdk.git): the Python and C++ SDKs, tutorials, public
+- [SDK](https://github.com/r2kernel/sdk.git): the Python, C++ and Rust SDKs, tutorials, public
   specifications, and C ABI headers.
 - [Documentation](https://github.com/r2kernel/docs.git): the source of the
   [documentation site](https://docs.r2kernel.org/).
