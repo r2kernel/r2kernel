@@ -5,9 +5,9 @@
 set -eu
 
 main() {
-VERSION=1.1.0
-TAG=v1.1.0
-EXPECTED_MANIFEST_SHA256=fb04d8f4cc08876e364737397bfb76b720109b8e52af495485a9cba8cc5bc9fe
+VERSION=1.2.0
+TAG=v1.2.0
+EXPECTED_MANIFEST_SHA256=69267ad41215b69884534bdbce874501d17a4d9a7a18034c558ed1dac618fa21
 DEFAULT_REPO_SLUG=r2kernel/r2kernel
 REPO_SLUG="${R2KERNEL_RELEASE_REPO_SLUG:-$DEFAULT_REPO_SLUG}"
 if [ -n "${R2KERNEL_INSTALL_ID:-}" ]; then
@@ -151,7 +151,7 @@ else
   exit 1
 fi
 
-DEFAULT_BASE_URL=https://download.r2kernel.org/r2kernel/releases/1.1.0
+DEFAULT_BASE_URL=https://download.r2kernel.org/r2kernel/releases/1.2.0
 DEFAULT_DISTRIBUTION_URL=https://download.r2kernel.org
 BASE_URL="${R2KERNEL_RELEASE_BASE_URL:-$DEFAULT_BASE_URL}"
 # A given distribution URL wins. A given release base URL alone names a static
